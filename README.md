@@ -42,7 +42,7 @@ Para aislar el universo cercano (régimen lineal) se aplicó el corte z < 0.15. 
 
 d_{\text{Mpc}} = 10^{\frac{m - M - 25}{5}}
 
-Posteriormente se descartaron *outliers* con d \ge 800\text{ Mpc} y se realizó una regresión lineal por mínimos cuadrados forzada al origen (v = H_0 \cdot d):
+Posteriormente se descartaron *outliers* con d \ge 800 Mpc y se realizó una regresión lineal por mínimos cuadrados forzada al origen (v = H_0 \cdot d):
 
 ```python
 # Filtrado de universo cercano y cálculo de distancia
@@ -73,8 +73,8 @@ plt.show()
 
 ## 4. Resultados y conclusiones
 
-* **Tasa de expansión estimada:** H_0 = 61.28\text{ km/s/Mpc}.
-* **Conclusión:** Los datos reales del SDSS confirman una relación lineal positiva entre la distancia y la velocidad de recesión de las galaxias. El valor obtenido se aproxima a un ~10% del rango cosmológico aceptado actualmente (67\text{–}73\text{ km/s/Mpc}), siendo la principal fuente de dispersión el supuesto de brillo intrínseco constante (M = -21.0).
+* **Tasa de expansión estimada:** H_0 = 61.28 km/s/Mpc.
+* **Conclusión:** Los datos reales del SDSS confirman una relación lineal positiva entre la distancia y la velocidad de recesión de las galaxias. El valor obtenido se aproxima a un ~10% del rango cosmológico aceptado actualmente 67–73 km/s/Mpc, siendo la principal fuente de dispersión el supuesto de brillo intrínseco constante (M = -21.0).
 
 ## 5. Referencia
 
